@@ -31,7 +31,6 @@ export default function SignUp() {
       const token = response.data.token;
       login(token);
       localStorage.setItem("username", name);
-      console.log("Response", response);
       if (response.status === 200) {
         setIsLoading(false);
         router.push("/dashboard");
